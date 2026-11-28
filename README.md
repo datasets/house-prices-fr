@@ -4,6 +4,9 @@ House prices in Paris since 1200
 
 ## Data
 
+This is a frozen snapshot and is no longer updated: both IGEDD source files are fixed historical series (1200–2012 and 1840–2020) that are not revised. Years 1200–1839 come from the older deflated series and 1840–2020 from the newer nominal IGEDD series (€, base 2000), so values are not comparable across the 1839/1840 junction.
+
+
 The data comes from the public cgedd's website : http://www.cgedd.developpement-durable.gouv.fr/prix-immobilier-evolution-a-long-terme-a1048.html.
 
 

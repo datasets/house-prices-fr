@@ -1,8 +1,6 @@
 name: Update house-prices-fr dataset
 
 on:
-  schedule:
-    - cron: '0 4 1 * *'
   workflow_dispatch:
 
 permissions:

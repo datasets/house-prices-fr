@@ -84,7 +84,8 @@ def main() -> None:
     legacy = build_legacy_series(get_excel(LEGACY_URL))
     modern = build_modern_series(get_excel(MODERN_URL))
     merged = pd.concat([legacy, modern], ignore_index=True)
-    merged = merged.sort_values("year").drop_duplicates(subset=["year"], keep="last")
+    # Stable sort so the modern series (concatenated last) always wins on overlapping years.
+    merged = merged.sort_values("year", kind="stable").drop_duplicates(subset=["year"], keep="last")
     merged.to_csv(data_dir / "paris.csv", index=False)
 
 
