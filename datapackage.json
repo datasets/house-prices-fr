@@ -1,7 +1,7 @@
 {
   "name": "house-prices-fr",
-  "title": "House prices in Paris since 1200",
-  "description": "Long-run historical house price index for Paris, based on CGEDD data and related historical sources.",
+  "title": "House Prices in Paris since 1200",
+  "description": "Paris home prices nearly quadrupled between 2000 and 2020, after falling by almost a third in the 1990s. A house price index for Paris going back to 1200, from Jacques Friggit's long-run series for the French environment ministry (CGEDD).",
   "profile": "data-package",
   "licenses": [
     {
@@ -47,5 +47,107 @@
   "upkeep": {
     "mode": "frozen",
     "snapshot": "2026-11-28"
-  }
+  },
+  "views": [
+    {
+      "name": "paris-since-1980",
+      "title": "Paris home prices nearly quadrupled between 2000 and 2020",
+      "description": "Paris house price index, 2000 = 1, in current euros (not adjusted for inflation). Prices peaked in 1991, fell by almost a third to 1997, then rose almost fivefold to 2020.",
+      "resources": [
+        "paris"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": "datum.year >= 1980"
+          },
+          {
+            "calculate": "datum['price index']",
+            "as": "index"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "tickCount": 8,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false
+                }
+              },
+              "y": {
+                "field": "index",
+                "type": "quantitative",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "title": "Price index (2000 = 1)"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "year",
+                  "type": "quantitative",
+                  "format": "d",
+                  "title": "Year"
+                },
+                {
+                  "field": "index",
+                  "type": "quantitative",
+                  "format": ".2f",
+                  "title": "Price index (2000 = 1)"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.year == 1991 || datum.year == 2020"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -6,
+              "dy": -8,
+              "color": "#555"
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "index",
+                "type": "quantitative"
+              },
+              "text": {
+                "condition": {
+                  "test": "datum.year == 1991",
+                  "value": "1991 peak"
+                },
+                "value": "2020: 3.7"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
 }

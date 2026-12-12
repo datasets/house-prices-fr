@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/house-prices-fr"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-House prices in Paris since 1200
+Paris home prices nearly quadrupled between 2000 and 2020, after falling by almost a third in the 1990s. This is a house price index for Paris going back to 1200, from Jacques Friggit's long-run series for the French environment ministry (CGEDD).
 
 ## Data
 
