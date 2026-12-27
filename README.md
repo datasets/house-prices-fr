@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/house-prices-fr"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Paris home prices nearly quadrupled between 2000 and 2020, then slipped by about a tenth by 2025. A yearly price index for homes in Paris from 1201 to 2025, before and after inflation, from Jacques Friggit's long-run series at the French environment ministry (IGEDD).
+Paris home prices nearly quadrupled between 2000 and 2020, then slipped by about a tenth by 2025; after inflation they nearly tripled, then fell by more than a fifth. A yearly price index for homes in Paris from 1201 to 2025, before and after inflation, from Jacques Friggit's long-run series at the French environment ministry (IGEDD).
 
 ## Data
 
