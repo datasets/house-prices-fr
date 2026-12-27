@@ -1,7 +1,7 @@
 {
   "name": "house-prices-fr",
   "title": "House Prices in Paris since 1200",
-  "description": "Paris home prices nearly quadrupled between 2000 and 2020, then slipped by about a tenth by 2025; after inflation they nearly tripled, then fell by more than a fifth. A yearly price index for homes in Paris from 1201 to 2025, before and after inflation, from Jacques Friggit's long-run series at the French environment ministry (IGEDD).",
+  "description": "Paris home prices nearly quadrupled between 2000 and 2020, then lost more than a fifth of their real value by 2025. A yearly price index for homes in Paris from 1201 to 2025, before and after inflation, from Jacques Friggit's long-run series at the French environment ministry (IGEDD).",
   "profile": "data-package",
   "licenses": [
     {
